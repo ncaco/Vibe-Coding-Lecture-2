@@ -1,0 +1,61 @@
+# Windows PowerShell 개발환경 규칙
+
+## 운영체제 인식
+- 사용자의 운영체제는 Windows입니다
+- 터미널 명령어는 PowerShell을 기준으로 작성합니다
+- Unix/Linux 명령어 대신 Windows PowerShell 명령어를 사용합니다
+
+## PowerShell 명령어 사용 규칙
+
+### 파일 및 디렉토리 조작
+- `ls` → `Get-ChildItem` 또는 `dir`
+- `cd` → `Set-Location` 또는 `cd` (PowerShell에서 지원)
+- `mkdir` → `New-Item -ItemType Directory` 또는 `md`
+- `rm` → `Remove-Item` 또는 `del`
+- `cp` → `Copy-Item`
+- `mv` → `Move-Item` 또는 `ren`
+
+### 환경 변수
+- `export` → `$env:VARIABLE_NAME = "value"`
+- 환경 변수 확인: `$env:VARIABLE_NAME`
+
+### 패키지 관리
+- npm, yarn, pnpm 등은 그대로 사용 (Node.js 도구)
+- Python: `python` 또는 `py` 명령어 사용
+- pip: `pip` 또는 `python -m pip`
+
+### 프로세스 관리
+- `ps` → `Get-Process`
+- 프로세스 종료: `Stop-Process -Name "processname"`
+
+### 네트워크 관련
+- `curl` → `Invoke-WebRequest` 또는 `curl` (PowerShell 6.0+)
+- `wget` → `Invoke-WebRequest`
+
+### 권한 관리
+- 관리자 권한 실행: `Start-Process powershell -Verb RunAs`
+- 스크립트 실행 정책: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
+
+### 경로 표기
+- Windows 경로 구분자 사용: `\` 또는 `/` (PowerShell에서 둘 다 지원)
+- 절대 경로: `C:\path\to\file`
+- 상대 경로: `.\file` 또는 `..\directory`
+
+### 스크립트 실행
+- PowerShell 스크립트: `.ps1` 확장자
+- 배치 파일: `.bat` 또는 `.cmd` 확장자
+- 실행: `.\script.ps1` 또는 `.\script.bat`
+
+## 개발 도구 설정
+- Git Bash 대신 PowerShell 사용
+- VS Code 터미널: PowerShell로 설정
+- WSL 사용 시에도 PowerShell 명령어 우선 고려
+
+## 주의사항
+- Unix 명령어를 제안할 때는 Windows 대응 명령어도 함께 제시
+- 경로 구분자와 파일 확장자에 주의
+- PowerShell 특유의 문법과 기능 활용
+description:
+globs:
+alwaysApply: false
+---

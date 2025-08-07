@@ -1,0 +1,264 @@
+{
+  "pageInfo": {
+    "title": "LearnAI - 세계 최고의 AI 학습 플랫폼",
+    "url": "https://learnai.com/",
+    "viewport": {
+      "width": 1118,
+      "height": 875
+    },
+    "timestamp": "2025-08-07T10:34:05.521Z"
+  },
+  "colors": {
+    "primary": [
+      "rgb(236, 72, 153)",
+      "rgb(244, 114, 182)",
+      "rgb(251, 113, 133)"
+    ],
+    "secondary": [
+      "rgb(34, 197, 94)",
+      "rgb(22, 163, 74)",
+      "rgb(21, 128, 61)"
+    ],
+    "background": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 250, 251)",
+      "rgb(243, 244, 246)",
+      "rgb(236, 72, 153)",
+      "rgb(34, 197, 94)"
+    ],
+    "text": [
+      "rgb(0, 0, 0)",
+      "rgb(17, 24, 39)",
+      "rgb(55, 65, 81)",
+      "rgb(107, 114, 128)",
+      "rgb(255, 255, 255)",
+      "rgb(236, 72, 153)",
+      "rgb(34, 197, 94)"
+    ],
+    "accent": [
+      "rgb(236, 72, 153)",
+      "rgb(34, 197, 94)",
+      "rgb(244, 114, 182)",
+      "rgb(22, 163, 74)",
+      "rgb(251, 113, 133)",
+      "rgb(21, 128, 61)"
+    ]
+  },
+  "typography": {
+    "fonts": [
+      "din-round, sans-serif",
+      "sans-serif",
+      "feather, sans-serif"
+    ],
+    "fontSizes": [
+      "13px",
+      "14px",
+      "15px",
+      "16px",
+      "17px",
+      "19px",
+      "32px",
+      "48px",
+      "64px"
+    ],
+    "fontWeights": [
+      "400",
+      "500",
+      "700"
+    ]
+  },
+  "layout": {
+    "sections": [
+      {
+        "tagName": "header",
+        "className": "_39290",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "70px 0px 0px"
+      },
+      {
+        "tagName": "nav",
+        "className": "lZqWH",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px"
+      },
+      {
+        "tagName": "main",
+        "className": "",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px"
+      },
+      {
+        "tagName": "section",
+        "className": "uU0-M",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "96px 0px"
+      },
+      {
+        "tagName": "section",
+        "className": "LlPOq",
+        "backgroundColor": "rgb(17, 24, 39)",
+        "padding": "0px"
+      },
+      {
+        "tagName": "footer",
+        "className": "_1nNuk",
+        "backgroundColor": "rgb(34, 197, 94)",
+        "padding": "0px"
+      }
+    ]
+  },
+  "images": [
+    {
+      "src": "https://learnai.com/images/logo.svg",
+      "alt": "LearnAI",
+      "width": 179,
+      "height": 42
+    },
+    {
+      "src": "https://learnai.com/images/premium-badge.svg",
+      "alt": "LearnAI 프리미엄",
+      "width": 418,
+      "height": 61
+    }
+  ],
+  "buttons": [
+    {
+      "text": "사이트 언어: 한⁠국⁠어",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "color": "rgb(107, 114, 128)",
+      "borderColor": "rgb(107, 114, 128)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "fontSize": "15px",
+      "fontWeight": "700"
+    },
+    {
+      "text": "계정이 이미 있습니다",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "color": "rgb(236, 72, 153)",
+      "borderColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "12px",
+      "padding": "0px 16px",
+      "fontSize": "15px",
+      "fontWeight": "700"
+    },
+    {
+      "text": "1주 무료 체험하기",
+      "backgroundColor": "rgb(236, 72, 153)",
+      "color": "rgb(255, 255, 255)",
+      "borderColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "12px",
+      "padding": "0px 16px",
+      "fontSize": "15px",
+      "fontWeight": "700"
+    }
+  ],
+  "links": [
+    {
+      "text": "시작하기",
+      "href": "https://learnai.com/register",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "text": "AI⁠ 기⁠초",
+      "href": "https://learnai.com/course/ai-basics",
+      "color": "rgb(107, 114, 128)"
+    },
+    {
+      "text": "그 효과도 입증되었어요",
+      "href": "https://learnai.com/efficacy",
+      "color": "rgb(236, 72, 153)"
+    },
+    {
+      "text": "Apple App Store에서 다운로드하기",
+      "href": "https://itunes.apple.com/kr/app/learnai",
+      "color": "rgb(55, 65, 81)"
+    },
+    {
+      "text": "Google Play에서 다운로드하기",
+      "href": "https://play.google.com/store/apps/details?id=com.learnai",
+      "color": "rgb(55, 65, 81)"
+    },
+    {
+      "text": "AI 자격증 취득하기",
+      "href": "https://certification.learnai.com/ko",
+      "color": "rgb(34, 197, 94)"
+    },
+    {
+      "text": "기업 교육 시작하기",
+      "href": "https://enterprise.learnai.com/",
+      "color": "rgb(34, 197, 94)"
+    },
+    {
+      "text": "AI 도구 자세히 알아보기",
+      "href": "https://learnai.com/tools",
+      "color": "rgb(34, 197, 94)"
+    },
+    {
+      "text": "머신러닝 실력 향상하기",
+      "href": "https://blog.learnai.com/machine-learning",
+      "color": "rgb(34, 197, 94)"
+    }
+  ],
+  "spacing": {
+    "margins": [
+      "0px 57.7143px",
+      "40px 0px 0px",
+      "0px 10px 0px 0px",
+      "0px 0px 12px",
+      "0px 0px 16px",
+      "10px 25px"
+    ],
+    "paddings": [
+      "70px 0px 0px",
+      "48px 0px",
+      "0px 16px",
+      "0px 40px",
+      "96px 0px",
+      "140px 0px 96px",
+      "9.5px 14px"
+    ]
+  },
+  "stylesheets": [
+    {
+      "href": "https://learnai.com/css/main.css",
+      "media": ""
+    },
+    {
+      "href": "https://learnai.com/css/app.css",
+      "media": ""
+    },
+    {
+      "href": "https://learnai.com/css/components.css",
+      "media": ""
+    },
+    {
+      "href": "https://learnai.com/css/responsive.css",
+      "media": ""
+    },
+    {
+      "href": "https://learnai.com/css/animations.css",
+      "media": ""
+    },
+    {
+      "href": "https://learnai.com/css/themes.css",
+      "media": ""
+    },
+    {
+      "href": "https://learnai.com/css/accessibility.css",
+      "media": ""
+    }
+  ],
+  "accessibility": {
+    "altTexts": [
+      {
+        "src": "https://learnai.com/images/logo.svg",
+        "alt": "LearnAI"
+      },
+      {
+        "src": "https://learnai.com/images/premium-badge.svg",
+        "alt": "LearnAI 프리미엄"
+      }
+    ]
+  }
+}
